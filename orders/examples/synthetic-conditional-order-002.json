@@ -1,0 +1,15 @@
+{
+  "order_id": "ord-2026-05-0002-SC",
+  "order_type": "synthetic-conditional",
+  "symbol": "TSLA",
+  "side": "sell",
+  "quantity": 200,
+  "condition_type": "volatility_above",
+  "condition_value": 0.45,
+  "limit_price": 248.00,
+  "time_in_force": "IOC",
+  "margin_ratio": 0.25,
+  "timestamp": "2026-05-15T11:15:00Z",
+  "trader_id": "trader-012",
+  "notes": "High-volatility scenario: size should be reduced per volatility-threshold-v1 (50% reduction applies)."
+}

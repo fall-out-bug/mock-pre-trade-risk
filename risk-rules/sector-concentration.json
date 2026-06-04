@@ -1,0 +1,14 @@
+{
+  "rule_id": "sector-concentration-v1",
+  "description": "Max concentration in one sector",
+  "max_percentage": 30,
+  "applies_to": ["all"],
+  "sector_mapping": {
+    "AAPL": "tech",
+    "GOOGL": "tech",
+    "MSFT": "tech",
+    "TSLA": "auto"
+  },
+  "updated": "2026-02-10",
+  "owner": "risk-engineering"
+}

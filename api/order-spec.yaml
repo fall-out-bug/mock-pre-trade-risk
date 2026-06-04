@@ -1,0 +1,78 @@
+openapi: 3.0.0
+info:
+  title: Pre-Trade Risk Order API
+  version: 1.0.0
+
+paths:
+  /orders:
+    post:
+      summary: Create new order
+      requestBody:
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Order'
+      responses:
+        '200':
+          description: Order accepted
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/OrderResponse'
+
+components:
+  schemas:
+    Order:
+      type: object
+      required:
+        - order_id
+        - symbol
+        - side
+        - quantity
+        - condition_type
+        - condition_value
+      properties:
+        order_id:
+          type: string
+          example: "ord-2026-06-0042"
+        symbol:
+          type: string
+          example: "AAPL"
+        side:
+          type: string
+          enum: [buy, sell]
+        quantity:
+          type: integer
+          minimum: 1
+          example: 100
+        condition_type:
+          type: string
+          enum: [price_above, price_below]
+        condition_value:
+          type: number
+          format: decimal
+          example: 150.00
+        limit_price:
+          type: number
+          format: decimal
+          example: 152.00
+        time_in_force:
+          type: string
+          enum: [gtc, ioc, fok]
+          default: gtc
+        # NOTE: margin_ratio is NOT in the API spec
+        # This is intentional — the field exists in the type description
+        # but was never added to the official API contract
+    
+    OrderResponse:
+      type: object
+      properties:
+        status:
+          type: string
+          enum: [accepted, rejected]
+        risk_score:
+          type: number
+        reasons:
+          type: array
+          items:
+            type: string

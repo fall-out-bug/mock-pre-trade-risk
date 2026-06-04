@@ -1,0 +1,19 @@
+{
+  "order_id": "ord-2026-05-0001-SC",
+  "order_type": "synthetic-conditional",
+  "symbol": "AAPL",
+  "side": "buy",
+  "quantity": 500,
+  "condition_type": "price_above",
+  "condition_value": 152.50,
+  "limit_price": 153.00,
+  "time_in_force": "GTC",
+  "margin_ratio": 0.15,
+  "risk_metadata": {
+    "portfolio_pct": 5.2,
+    "sector": "tech"
+  },
+  "timestamp": "2026-05-15T10:30:00Z",
+  "trader_id": "trader-007",
+  "notes": "Standard synthetic-conditional order. margin_ratio reflects current margin requirement for this symbol class."
+}

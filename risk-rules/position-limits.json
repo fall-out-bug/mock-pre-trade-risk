@@ -1,0 +1,13 @@
+{
+  "rule_id": "position-limits-v2",
+  "description": "Maximum position per symbol per account",
+  "limits": {
+    "AAPL": 5000000,
+    "GOOGL": 2500000,
+    "MSFT": 4000000,
+    "TSLA": 1000000
+  },
+  "applies_to": ["all"],
+  "updated": "2026-03-20",
+  "owner": "risk-engineering"
+}

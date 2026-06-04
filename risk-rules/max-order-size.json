@@ -1,0 +1,8 @@
+{
+  "rule_id": "max-order-size",
+  "description": "Максимальный размер ордера",
+  "max_quantity": 1000,
+  "enabled": true,
+  "owner": "risk-team@moex.ru",
+  "last_updated": "2026-04-15"
+}
